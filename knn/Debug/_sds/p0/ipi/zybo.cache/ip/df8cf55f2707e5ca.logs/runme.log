@@ -1,0 +1,155 @@
+
+*** Running vivado
+    with args -log zybo_xbar_1.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source zybo_xbar_1.tcl
+
+
+
+****** Vivado v2016.4_sdx (64-bit)
+  **** SW Build 1806307 on Thu Mar  9 15:24:27 MST 2017
+  **** IP Build 1759159 on Thu Jan 26 07:31:30 MST 2017
+    ** Copyright 1986-2016 Xilinx, Inc. All Rights Reserved.
+
+Sourcing tcl script '/opt/Xilinx/SDx/2016.4/Vivado/scripts/init.tcl'
+0 Beta devices matching pattern found, 0 enabled.
+Loaded SDSoC Platform Tcl Library
+source zybo_xbar_1.tcl -notrace
+Starting RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1237.211 ; gain = 336.086 ; free physical = 17988 ; free virtual = 43176
+INFO: [Synth 8-638] synthesizing module 'zybo_xbar_1' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ip/zybo_xbar_1/synth/zybo_xbar_1.v:59]
+INFO: [Synth 8-638] synthesizing module 'axi_crossbar_v2_1_12_axi_crossbar' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:4882]
+INFO: [Synth 8-638] synthesizing module 'axi_crossbar_v2_1_12_crossbar' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:2239]
+INFO: [Synth 8-638] synthesizing module 'axi_crossbar_v2_1_12_si_transactor' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:3798]
+INFO: [Synth 8-638] synthesizing module 'axi_crossbar_v2_1_12_addr_decoder' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:794]
+INFO: [Synth 8-638] synthesizing module 'generic_baseblocks_v2_1_0_comparator_static' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2133]
+INFO: [Synth 8-638] synthesizing module 'generic_baseblocks_v2_1_0_carry_and' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:62]
+INFO: [Synth 8-256] done synthesizing module 'generic_baseblocks_v2_1_0_carry_and' (1#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:62]
+INFO: [Synth 8-256] done synthesizing module 'generic_baseblocks_v2_1_0_comparator_static' (2#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2133]
+INFO: [Synth 8-638] synthesizing module 'generic_baseblocks_v2_1_0_comparator_static__parameterized0' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2133]
+INFO: [Synth 8-256] done synthesizing module 'generic_baseblocks_v2_1_0_comparator_static__parameterized0' (2#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2133]
+INFO: [Synth 8-638] synthesizing module 'generic_baseblocks_v2_1_0_comparator_static__parameterized1' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2133]
+INFO: [Synth 8-256] done synthesizing module 'generic_baseblocks_v2_1_0_comparator_static__parameterized1' (2#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2133]
+INFO: [Synth 8-638] synthesizing module 'generic_baseblocks_v2_1_0_comparator_static__parameterized2' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2133]
+INFO: [Synth 8-256] done synthesizing module 'generic_baseblocks_v2_1_0_comparator_static__parameterized2' (2#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2133]
+INFO: [Synth 8-256] done synthesizing module 'axi_crossbar_v2_1_12_addr_decoder' (3#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:794]
+INFO: [Synth 8-638] synthesizing module 'axi_data_fifo_v2_1_10_axic_srl_fifo' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:698]
+INFO: [Synth 8-638] synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-638] synthesizing module 'SRLC32E' [/opt/Xilinx/SDx/2016.4/Vivado/scripts/rt/data/unisim_comp.v:43478]
+INFO: [Synth 8-256] done synthesizing module 'SRLC32E' (4#1) [/opt/Xilinx/SDx/2016.4/Vivado/scripts/rt/data/unisim_comp.v:43478]
+INFO: [Synth 8-256] done synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl' (5#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-256] done synthesizing module 'axi_data_fifo_v2_1_10_axic_srl_fifo' (6#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:698]
+INFO: [Synth 8-638] synthesizing module 'generic_baseblocks_v2_1_0_mux_enc' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2452]
+INFO: [Synth 8-256] done synthesizing module 'generic_baseblocks_v2_1_0_mux_enc' (7#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2452]
+INFO: [Synth 8-256] done synthesizing module 'axi_crossbar_v2_1_12_si_transactor' (8#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:3798]
+INFO: [Synth 8-638] synthesizing module 'axi_crossbar_v2_1_12_si_transactor__parameterized0' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:3798]
+INFO: [Synth 8-638] synthesizing module 'generic_baseblocks_v2_1_0_mux_enc__parameterized0' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2452]
+INFO: [Synth 8-256] done synthesizing module 'generic_baseblocks_v2_1_0_mux_enc__parameterized0' (8#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2452]
+INFO: [Synth 8-256] done synthesizing module 'axi_crossbar_v2_1_12_si_transactor__parameterized0' (8#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:3798]
+INFO: [Synth 8-638] synthesizing module 'axi_crossbar_v2_1_12_splitter' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:4459]
+INFO: [Synth 8-256] done synthesizing module 'axi_crossbar_v2_1_12_splitter' (9#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:4459]
+INFO: [Synth 8-638] synthesizing module 'axi_crossbar_v2_1_12_wdata_router' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:4734]
+INFO: [Synth 8-638] synthesizing module 'axi_data_fifo_v2_1_10_axic_reg_srl_fifo' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:889]
+INFO: [Synth 8-638] synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized0' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-256] done synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized0' (9#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-256] done synthesizing module 'axi_data_fifo_v2_1_10_axic_reg_srl_fifo' (10#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:889]
+INFO: [Synth 8-256] done synthesizing module 'axi_crossbar_v2_1_12_wdata_router' (11#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:4734]
+INFO: [Synth 8-638] synthesizing module 'axi_crossbar_v2_1_12_addr_decoder__parameterized0' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:794]
+INFO: [Synth 8-256] done synthesizing module 'axi_crossbar_v2_1_12_addr_decoder__parameterized0' (11#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:794]
+INFO: [Synth 8-638] synthesizing module 'axi_crossbar_v2_1_12_addr_decoder__parameterized1' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:794]
+INFO: [Synth 8-256] done synthesizing module 'axi_crossbar_v2_1_12_addr_decoder__parameterized1' (11#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:794]
+INFO: [Synth 8-638] synthesizing module 'axi_data_fifo_v2_1_10_axic_srl_fifo__parameterized0' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:698]
+INFO: [Synth 8-256] done synthesizing module 'axi_data_fifo_v2_1_10_axic_srl_fifo__parameterized0' (11#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:698]
+INFO: [Synth 8-638] synthesizing module 'axi_crossbar_v2_1_12_wdata_mux' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:4559]
+INFO: [Synth 8-638] synthesizing module 'axi_data_fifo_v2_1_10_axic_reg_srl_fifo__parameterized0' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:889]
+INFO: [Synth 8-256] done synthesizing module 'axi_data_fifo_v2_1_10_axic_reg_srl_fifo__parameterized0' (11#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:889]
+INFO: [Synth 8-638] synthesizing module 'generic_baseblocks_v2_1_0_mux_enc__parameterized1' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2452]
+INFO: [Synth 8-256] done synthesizing module 'generic_baseblocks_v2_1_0_mux_enc__parameterized1' (11#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2452]
+INFO: [Synth 8-256] done synthesizing module 'axi_crossbar_v2_1_12_wdata_mux' (12#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:4559]
+INFO: [Synth 8-638] synthesizing module 'axi_register_slice_v2_1_11_axi_register_slice' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/0b6b/hdl/axi_register_slice_v2_1_vl_rfs.v:791]
+INFO: [Synth 8-638] synthesizing module 'axi_infrastructure_v1_1_0_axi2vector' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7e3a/hdl/axi_infrastructure_v1_1_vl_rfs.v:60]
+INFO: [Synth 8-256] done synthesizing module 'axi_infrastructure_v1_1_0_axi2vector' (13#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7e3a/hdl/axi_infrastructure_v1_1_vl_rfs.v:60]
+INFO: [Synth 8-638] synthesizing module 'axi_register_slice_v2_1_11_axic_register_slice' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/0b6b/hdl/axi_register_slice_v2_1_vl_rfs.v:85]
+INFO: [Synth 8-256] done synthesizing module 'axi_register_slice_v2_1_11_axic_register_slice' (14#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/0b6b/hdl/axi_register_slice_v2_1_vl_rfs.v:85]
+INFO: [Synth 8-638] synthesizing module 'axi_register_slice_v2_1_11_axic_register_slice__parameterized0' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/0b6b/hdl/axi_register_slice_v2_1_vl_rfs.v:85]
+INFO: [Synth 8-256] done synthesizing module 'axi_register_slice_v2_1_11_axic_register_slice__parameterized0' (14#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/0b6b/hdl/axi_register_slice_v2_1_vl_rfs.v:85]
+INFO: [Synth 8-638] synthesizing module 'axi_register_slice_v2_1_11_axic_register_slice__parameterized1' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/0b6b/hdl/axi_register_slice_v2_1_vl_rfs.v:85]
+INFO: [Synth 8-256] done synthesizing module 'axi_register_slice_v2_1_11_axic_register_slice__parameterized1' (14#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/0b6b/hdl/axi_register_slice_v2_1_vl_rfs.v:85]
+INFO: [Synth 8-638] synthesizing module 'axi_register_slice_v2_1_11_axic_register_slice__parameterized2' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/0b6b/hdl/axi_register_slice_v2_1_vl_rfs.v:85]
+INFO: [Synth 8-256] done synthesizing module 'axi_register_slice_v2_1_11_axic_register_slice__parameterized2' (14#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/0b6b/hdl/axi_register_slice_v2_1_vl_rfs.v:85]
+INFO: [Synth 8-638] synthesizing module 'axi_infrastructure_v1_1_0_vector2axi' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7e3a/hdl/axi_infrastructure_v1_1_vl_rfs.v:474]
+INFO: [Synth 8-256] done synthesizing module 'axi_infrastructure_v1_1_0_vector2axi' (15#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7e3a/hdl/axi_infrastructure_v1_1_vl_rfs.v:474]
+INFO: [Synth 8-256] done synthesizing module 'axi_register_slice_v2_1_11_axi_register_slice' (16#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/0b6b/hdl/axi_register_slice_v2_1_vl_rfs.v:791]
+INFO: [Synth 8-638] synthesizing module 'axi_crossbar_v2_1_12_addr_decoder__parameterized2' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:794]
+INFO: [Synth 8-256] done synthesizing module 'axi_crossbar_v2_1_12_addr_decoder__parameterized2' (16#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:794]
+INFO: [Synth 8-638] synthesizing module 'axi_crossbar_v2_1_12_addr_decoder__parameterized3' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:794]
+INFO: [Synth 8-256] done synthesizing module 'axi_crossbar_v2_1_12_addr_decoder__parameterized3' (16#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:794]
+INFO: [Synth 8-638] synthesizing module 'axi_data_fifo_v2_1_10_axic_srl_fifo__parameterized1' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:698]
+INFO: [Synth 8-638] synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized1' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-256] done synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized1' (16#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-638] synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized2' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-256] done synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized2' (16#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-638] synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized3' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-256] done synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized3' (16#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-638] synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized4' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-256] done synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized4' (16#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-638] synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized5' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-256] done synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized5' (16#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-638] synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized6' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-256] done synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized6' (16#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-638] synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized7' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-256] done synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized7' (16#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-638] synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized8' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-256] done synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized8' (16#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-256] done synthesizing module 'axi_data_fifo_v2_1_10_axic_srl_fifo__parameterized1' (16#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:698]
+INFO: [Synth 8-638] synthesizing module 'axi_crossbar_v2_1_12_wdata_mux__parameterized0' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:4559]
+INFO: [Synth 8-638] synthesizing module 'axi_data_fifo_v2_1_10_axic_reg_srl_fifo__parameterized1' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:889]
+INFO: [Synth 8-638] synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized9' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-256] done synthesizing module 'axi_data_fifo_v2_1_10_ndeep_srl__parameterized9' (16#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:1134]
+INFO: [Synth 8-256] done synthesizing module 'axi_data_fifo_v2_1_10_axic_reg_srl_fifo__parameterized1' (16#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/39ba/hdl/axi_data_fifo_v2_1_vl_rfs.v:889]
+INFO: [Synth 8-638] synthesizing module 'generic_baseblocks_v2_1_0_mux_enc__parameterized2' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2452]
+INFO: [Synth 8-256] done synthesizing module 'generic_baseblocks_v2_1_0_mux_enc__parameterized2' (16#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2452]
+INFO: [Synth 8-256] done synthesizing module 'axi_crossbar_v2_1_12_wdata_mux__parameterized0' (16#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:4559]
+INFO: [Synth 8-638] synthesizing module 'axi_crossbar_v2_1_12_decerr_slave' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:3500]
+INFO: [Synth 8-256] done synthesizing module 'axi_crossbar_v2_1_12_decerr_slave' (17#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:3500]
+INFO: [Synth 8-638] synthesizing module 'axi_crossbar_v2_1_12_addr_arbiter' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:423]
+INFO: [Synth 8-638] synthesizing module 'generic_baseblocks_v2_1_0_mux_enc__parameterized3' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2452]
+INFO: [Synth 8-256] done synthesizing module 'generic_baseblocks_v2_1_0_mux_enc__parameterized3' (17#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2452]
+INFO: [Synth 8-638] synthesizing module 'generic_baseblocks_v2_1_0_mux_enc__parameterized4' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2452]
+INFO: [Synth 8-256] done synthesizing module 'generic_baseblocks_v2_1_0_mux_enc__parameterized4' (17#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/7ee0/hdl/generic_baseblocks_v2_1_vl_rfs.v:2452]
+INFO: [Synth 8-256] done synthesizing module 'axi_crossbar_v2_1_12_addr_arbiter' (18#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:423]
+INFO: [Synth 8-256] done synthesizing module 'axi_crossbar_v2_1_12_crossbar' (19#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:2239]
+INFO: [Synth 8-256] done synthesizing module 'axi_crossbar_v2_1_12_axi_crossbar' (20#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/896d/hdl/axi_crossbar_v2_1_vl_rfs.v:4882]
+INFO: [Synth 8-256] done synthesizing module 'zybo_xbar_1' (21#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ip/zybo_xbar_1/synth/zybo_xbar_1.v:59]
+Finished RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1362.680 ; gain = 461.555 ; free physical = 17290 ; free virtual = 42477
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1362.680 ; gain = 461.555 ; free physical = 17270 ; free virtual = 42457
+INFO: [Device 21-403] Loading part xc7z010clg400-2
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.04 . Memory (MB): peak = 1616.711 ; gain = 0.000 ; free physical = 16758 ; free virtual = 41944
+Finished Constraint Validation : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1616.711 ; gain = 715.586 ; free physical = 17334 ; free virtual = 42548
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1616.711 ; gain = 715.586 ; free physical = 17334 ; free virtual = 42548
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1616.711 ; gain = 715.586 ; free physical = 17334 ; free virtual = 42548
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1616.711 ; gain = 715.586 ; free physical = 17322 ; free virtual = 42534
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1616.711 ; gain = 715.586 ; free physical = 18453 ; free virtual = 43666
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 1616.711 ; gain = 715.586 ; free physical = 18350 ; free virtual = 43562
+Finished Timing Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 1616.711 ; gain = 715.586 ; free physical = 18372 ; free virtual = 43584
+Finished Technology Mapping : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 1616.711 ; gain = 715.586 ; free physical = 18360 ; free virtual = 43573
+Finished IO Insertion : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1616.711 ; gain = 715.586 ; free physical = 18367 ; free virtual = 43577
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1616.711 ; gain = 715.586 ; free physical = 18367 ; free virtual = 43577
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1616.711 ; gain = 715.586 ; free physical = 18367 ; free virtual = 43577
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1616.711 ; gain = 715.586 ; free physical = 18367 ; free virtual = 43577
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1616.711 ; gain = 715.586 ; free physical = 18367 ; free virtual = 43577
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1616.711 ; gain = 715.586 ; free physical = 18367 ; free virtual = 43577
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |LUT1    |     9|
+|2     |LUT2    |   211|
+|3     |LUT3    |    97|
+|4     |LUT4    |    26|
+|5     |LUT5    |    43|
+|6     |LUT6    |    92|
+|7     |SRLC32E |     3|
+|8     |FDRE    |   352|
+|9     |FDSE    |    12|
++------+--------+------+
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1616.711 ; gain = 715.586 ; free physical = 18367 ; free virtual = 43577
+synth_design: Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1624.719 ; gain = 467.508 ; free physical = 18332 ; free virtual = 43545

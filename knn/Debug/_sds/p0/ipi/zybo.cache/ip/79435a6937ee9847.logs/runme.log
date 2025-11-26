@@ -1,0 +1,934 @@
+
+*** Running vivado
+    with args -log zybo_calcDistancesHW_1_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source zybo_calcDistancesHW_1_0.tcl
+
+
+
+****** Vivado v2016.4_sdx (64-bit)
+  **** SW Build 1806307 on Thu Mar  9 15:24:27 MST 2017
+  **** IP Build 1759159 on Thu Jan 26 07:31:30 MST 2017
+    ** Copyright 1986-2016 Xilinx, Inc. All Rights Reserved.
+
+Sourcing tcl script '/opt/Xilinx/SDx/2016.4/Vivado/scripts/init.tcl'
+0 Beta devices matching pattern found, 0 enabled.
+Loaded SDSoC Platform Tcl Library
+source zybo_calcDistancesHW_1_0.tcl -notrace
+Command: synth_design -top zybo_calcDistancesHW_1_0 -part xc7z010clg400-2 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z010'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 31743 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1225.215 ; gain = 324.086 ; free physical = 19221 ; free virtual = 44404
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'zybo_calcDistancesHW_1_0' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ip/zybo_calcDistancesHW_1_0/synth/zybo_calcDistancesHW_1_0.v:57]
+INFO: [Synth 8-638] synthesizing module 'calcDistancesHW' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:12]
+INFO: [Synth 8-5534] Detected attribute (* fsm_encoding = "none" *) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:48]
+INFO: [Synth 8-638] synthesizing module 'calcDistancesHW_dbkb' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_dbkb.v:58]
+INFO: [Synth 8-638] synthesizing module 'calcDistancesHW_dbkb_ram' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_dbkb.v:9]
+INFO: [Synth 8-5534] Detected attribute (* ram_style = "block" *) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_dbkb.v:25]
+INFO: [Synth 8-256] done synthesizing module 'calcDistancesHW_dbkb_ram' (1#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_dbkb.v:9]
+INFO: [Synth 8-256] done synthesizing module 'calcDistancesHW_dbkb' (2#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_dbkb.v:58]
+INFO: [Synth 8-638] synthesizing module 'calcDistancesHW_dfYi' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_dfYi.v:46]
+INFO: [Synth 8-638] synthesizing module 'calcDistancesHW_dfYi_ram' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_dfYi.v:9]
+INFO: [Synth 8-5534] Detected attribute (* ram_style = "block" *) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_dfYi.v:22]
+INFO: [Synth 8-256] done synthesizing module 'calcDistancesHW_dfYi_ram' (3#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_dfYi.v:9]
+INFO: [Synth 8-256] done synthesizing module 'calcDistancesHW_dfYi' (4#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_dfYi.v:46]
+INFO: [Synth 8-638] synthesizing module 'calcDistancesHW_fg8j' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fg8j.v:11]
+INFO: [Synth 8-638] synthesizing module 'calcDistancesHW_ap_faddfsub_2_full_dsp_32' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/ip/calcDistancesHW_ap_faddfsub_2_full_dsp_32.vhd:74]
+INFO: [Synth 8-3491] module 'floating_point_v7_1_3' declared at '/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/ad02/hdl/floating_point_v7_1_vh_rfs.vhd:91604' bound to instance 'U0' of component 'floating_point_v7_1_3' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/ip/calcDistancesHW_ap_faddfsub_2_full_dsp_32.vhd:202]
+INFO: [Synth 8-256] done synthesizing module 'calcDistancesHW_ap_faddfsub_2_full_dsp_32' (22#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/ip/calcDistancesHW_ap_faddfsub_2_full_dsp_32.vhd:74]
+INFO: [Synth 8-256] done synthesizing module 'calcDistancesHW_fg8j' (23#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fg8j.v:11]
+INFO: [Synth 8-638] synthesizing module 'calcDistancesHW_fhbi' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fhbi.v:11]
+INFO: [Synth 8-638] synthesizing module 'calcDistancesHW_ap_fadd_2_full_dsp_32' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/ip/calcDistancesHW_ap_fadd_2_full_dsp_32.vhd:72]
+INFO: [Synth 8-3491] module 'floating_point_v7_1_3' declared at '/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/ad02/hdl/floating_point_v7_1_vh_rfs.vhd:91604' bound to instance 'U0' of component 'floating_point_v7_1_3' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/ip/calcDistancesHW_ap_fadd_2_full_dsp_32.vhd:198]
+INFO: [Synth 8-256] done synthesizing module 'calcDistancesHW_ap_fadd_2_full_dsp_32' (24#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/ip/calcDistancesHW_ap_fadd_2_full_dsp_32.vhd:72]
+INFO: [Synth 8-256] done synthesizing module 'calcDistancesHW_fhbi' (25#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fhbi.v:11]
+INFO: [Synth 8-638] synthesizing module 'calcDistancesHW_fibs' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fibs.v:11]
+INFO: [Synth 8-638] synthesizing module 'calcDistancesHW_ap_fmul_1_max_dsp_32' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/ip/calcDistancesHW_ap_fmul_1_max_dsp_32.vhd:72]
+INFO: [Synth 8-3491] module 'floating_point_v7_1_3' declared at '/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/ad02/hdl/floating_point_v7_1_vh_rfs.vhd:91604' bound to instance 'U0' of component 'floating_point_v7_1_3' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/ip/calcDistancesHW_ap_fmul_1_max_dsp_32.vhd:198]
+INFO: [Synth 8-256] done synthesizing module 'calcDistancesHW_ap_fmul_1_max_dsp_32' (33#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/ip/calcDistancesHW_ap_fmul_1_max_dsp_32.vhd:72]
+INFO: [Synth 8-256] done synthesizing module 'calcDistancesHW_fibs' (34#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fibs.v:11]
+INFO: [Synth 8-638] synthesizing module 'calcDistancesHW_fjbC' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fjbC.v:11]
+INFO: [Synth 8-638] synthesizing module 'calcDistancesHW_ap_fsqrt_8_no_dsp_32' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/ip/calcDistancesHW_ap_fsqrt_8_no_dsp_32.vhd:70]
+INFO: [Synth 8-3491] module 'floating_point_v7_1_3' declared at '/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/ad02/hdl/floating_point_v7_1_vh_rfs.vhd:91604' bound to instance 'U0' of component 'floating_point_v7_1_3' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/ip/calcDistancesHW_ap_fsqrt_8_no_dsp_32.vhd:194]
+INFO: [Synth 8-256] done synthesizing module 'calcDistancesHW_ap_fsqrt_8_no_dsp_32' (41#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/ip/calcDistancesHW_ap_fsqrt_8_no_dsp_32.vhd:70]
+INFO: [Synth 8-256] done synthesizing module 'calcDistancesHW_fjbC' (42#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fjbC.v:11]
+INFO: [Synth 8-638] synthesizing module 'calcDistancesHW_mkbM' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_mkbM.v:11]
+INFO: [Synth 8-256] done synthesizing module 'calcDistancesHW_mkbM' (43#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_mkbM.v:11]
+INFO: [Synth 8-256] done synthesizing module 'calcDistancesHW' (44#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:12]
+INFO: [Synth 8-256] done synthesizing module 'zybo_calcDistancesHW_1_0' (45#1) [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ip/zybo_calcDistancesHW_1_0/synth/zybo_calcDistancesHW_1_0.v:57]
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized557 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized557 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized557 has unconnected port SINIT
+WARNING: [Synth 8-3331] design flt_dec_op__parameterized0 has unconnected port DEC_OP_STATE[11]
+WARNING: [Synth 8-3331] design flt_dec_op__parameterized0 has unconnected port DEC_OP_STATE[10]
+WARNING: [Synth 8-3331] design flt_dec_op__parameterized0 has unconnected port DEC_OP_STATE[9]
+WARNING: [Synth 8-3331] design flt_dec_op__parameterized0 has unconnected port DEC_OP_STATE[8]
+WARNING: [Synth 8-3331] design flt_dec_op__parameterized0 has unconnected port DIVIDE_BY_ZERO_IN
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized555 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized555 has unconnected port CE
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized555 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized555 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized555 has unconnected port SINIT
+WARNING: [Synth 8-3331] design carry_chain__parameterized35 has unconnected port B[11]
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized553 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized553 has unconnected port CE
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized553 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized553 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized553 has unconnected port SINIT
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized541 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized541 has unconnected port CE
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized541 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized541 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized541 has unconnected port SINIT
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized539 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized539 has unconnected port CE
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized539 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized539 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized539 has unconnected port SINIT
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized537 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized537 has unconnected port CE
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized537 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized537 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized537 has unconnected port SINIT
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized535 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized535 has unconnected port CE
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized535 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized535 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized535 has unconnected port SINIT
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized551 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized551 has unconnected port CE
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized551 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized551 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized551 has unconnected port SINIT
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized549 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized549 has unconnected port CE
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized549 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized549 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized549 has unconnected port SINIT
+WARNING: [Synth 8-3331] design flt_round_bit has unconnected port NORMALIZE[1]
+WARNING: [Synth 8-3331] design flt_round_bit has unconnected port FIXED_POINT
+WARNING: [Synth 8-3331] design flt_round_bit has unconnected port FIX_MANT_SIGN
+WARNING: [Synth 8-3331] design flt_round_bit has unconnected port SIGN
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized547 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized547 has unconnected port CE
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized547 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized547 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized547 has unconnected port SINIT
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized545 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized545 has unconnected port CE
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized545 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized545 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized545 has unconnected port SINIT
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized543 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized543 has unconnected port CE
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized543 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized543 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized543 has unconnected port SINIT
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized533 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized533 has unconnected port CE
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized533 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized533 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized533 has unconnected port SINIT
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized531 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized531 has unconnected port CE
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized531 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized531 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized531 has unconnected port SINIT
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized529 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized529 has unconnected port CE
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized529 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized529 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized529 has unconnected port SINIT
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized527 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized527 has unconnected port CE
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized527 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized527 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized527 has unconnected port SINIT
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized525 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized525 has unconnected port CE
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized525 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized525 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized525 has unconnected port SINIT
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized523 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized523 has unconnected port CE
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized523 has unconnected port SCLR
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized523 has unconnected port SSET
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized523 has unconnected port SINIT
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized521 has unconnected port CLK
+WARNING: [Synth 8-3331] design xbip_pipe_v3_0_3_viv__parameterized521 has unconnected port CE
+INFO: [Common 17-14] Message 'Synth 8-3331' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1367.684 ; gain = 466.555 ; free physical = 17923 ; free virtual = 43116
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 1367.684 ; gain = 466.555 ; free physical = 17794 ; free virtual = 42977
+---------------------------------------------------------------------------------
+INFO: [Netlist 29-17] Analyzing 2545 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Device 21-403] Loading part xc7z010clg400-2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ip/zybo_calcDistancesHW_1_0/constraints/calcDistancesHW_ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ip/zybo_calcDistancesHW_1_0/constraints/calcDistancesHW_ooc.xdc] for cell 'inst'
+Parsing XDC File [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_calcDistancesHW_1_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_calcDistancesHW_1_0_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 176 instances were transformed.
+  FDE => FDRE: 176 instances
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.67 ; elapsed = 00:00:00.20 . Memory (MB): peak = 1764.074 ; gain = 9.000 ; free physical = 17416 ; free virtual = 42603
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:22 ; elapsed = 00:00:21 . Memory (MB): peak = 1764.074 ; gain = 862.945 ; free physical = 17056 ; free virtual = 42242
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z010clg400-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:22 ; elapsed = 00:00:21 . Memory (MB): peak = 1764.074 ; gain = 862.945 ; free physical = 17056 ; free virtual = 42242
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property DONT_TOUCH = true for inst. (constraint file  auto generated constraint, line ).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:22 ; elapsed = 00:00:21 . Memory (MB): peak = 1764.074 ; gain = 862.945 ; free physical = 17056 ; free virtual = 42242
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5546] ROM "exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "exp_over_int" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ip_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "exp_over_int" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ip_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "det_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "exp_just_over_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "flow_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "flow_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "exp_just_over_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "flow_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "flow_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "state_int_up" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5545] ROM "chunk_is_zero_ip" won't be mapped to RAM because address size (36) is larger than maximum supported(25)
+INFO: [Synth 8-4471] merging register 'tmp_23_reg_1940_reg[2:0]' into 'tmp_5_reg_1633_reg[2:0]' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:5078]
+WARNING: [Synth 8-3936] Found unconnected internal register 'tmp_23_reg_1940_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:3251]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter37_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2164]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter36_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2162]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter35_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2160]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter34_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2158]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter33_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2156]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter32_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2154]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter31_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2152]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter30_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2150]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter29_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2146]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter28_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2144]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter27_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2142]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter26_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2140]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter25_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2138]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter24_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2136]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter23_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2134]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter22_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2132]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter21_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2130]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter20_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2128]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter19_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2124]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter18_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2122]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter17_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2120]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter16_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2118]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter15_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2116]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter14_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2114]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter13_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2112]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter12_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2110]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter11_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2108]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter10_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2106]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter9_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2106]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter8_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2201]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter7_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2196]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter6_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2190]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter5_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2183]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter4_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2175]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter3_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2166]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter2_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2148]
+WARNING: [Synth 8-3936] Found unconnected internal register 'ap_pipeline_reg_pp2_iter1_i2_reg_868_reg' and it is trimmed from '11' to '10' bits. [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW.v:2126]
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-5546] ROM "exitcond5_fu_993_p2" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "exitcond3_fu_1115_p2" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "exitcond2_fu_1326_p2" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "exitcond_fu_1607_p2" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "exitcond5_fu_993_p2" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "exitcond3_fu_1115_p2" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "exitcond2_fu_1326_p2" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "exitcond_fu_1607_p2" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ap_NS_fsm" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "grp_fu_903_opcode" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "grp_fu_923_opcode" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "grp_fu_927_opcode" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "grp_fu_935_opcode" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:24 ; elapsed = 00:00:23 . Memory (MB): peak = 1764.074 ; gain = 862.945 ; free physical = 17031 ; free virtual = 42240
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++------+---------------------+------------+----------+
+|      |RTL Partition        |Replication |Instances |
++------+---------------------+------------+----------+
+|1     |calcDistancesHW__GB0 |           1|     28705|
+|2     |calcDistancesHW__GB1 |           1|     11585|
+|3     |calcDistancesHW__GB2 |           1|     12575|
++------+---------------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 80 (col length:40)
+BRAMs: 120 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/exp_over_int" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/ip_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/exp_over_int" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/ip_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/exp_over_int" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/ip_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/exp_over_int" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/ip_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/exp_over_int" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/ip_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/exp_over_int" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/ip_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/exp_over_int" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/ip_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/exp_over_int" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/ip_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/exp_over_int" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/ip_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/exp_over_int" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/ip_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/exp_over_int" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/ip_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_A/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/COND_DET_B/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/exp_over_int" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/ip_sig" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "MULT.OP/EXP/COND_DET_A/exp_all_one_ip" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "MULT.OP/EXP/COND_DET_A/exp_all_zero_ip" won't be mapped to RAM because it is too sparse
+INFO: [Common 17-14] Message 'Synth 8-5546' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-4471] merging register 'calcDistancesHW_fibs_U17/din1_buf1_reg[31:0]' into 'calcDistancesHW_fibs_U17/din0_buf1_reg[31:0]' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fibs.v:54]
+INFO: [Synth 8-4471] merging register 'calcDistancesHW_fibs_U18/din1_buf1_reg[31:0]' into 'calcDistancesHW_fibs_U18/din0_buf1_reg[31:0]' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fibs.v:54]
+INFO: [Synth 8-4471] merging register 'calcDistancesHW_fibs_U19/din1_buf1_reg[31:0]' into 'calcDistancesHW_fibs_U19/din0_buf1_reg[31:0]' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fibs.v:54]
+INFO: [Synth 8-4471] merging register 'calcDistancesHW_fibs_U20/din1_buf1_reg[31:0]' into 'calcDistancesHW_fibs_U20/din0_buf1_reg[31:0]' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fibs.v:54]
+INFO: [Synth 8-4471] merging register 'calcDistancesHW_fibs_U21/din1_buf1_reg[31:0]' into 'calcDistancesHW_fibs_U21/din0_buf1_reg[31:0]' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fibs.v:54]
+INFO: [Synth 8-4471] merging register 'calcDistancesHW_fibs_U22/din1_buf1_reg[31:0]' into 'calcDistancesHW_fibs_U22/din0_buf1_reg[31:0]' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fibs.v:54]
+INFO: [Synth 8-4471] merging register 'calcDistancesHW_fibs_U23/din1_buf1_reg[31:0]' into 'calcDistancesHW_fibs_U23/din0_buf1_reg[31:0]' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fibs.v:54]
+INFO: [Synth 8-4471] merging register 'calcDistancesHW_fibs_U24/din1_buf1_reg[31:0]' into 'calcDistancesHW_fibs_U24/din0_buf1_reg[31:0]' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fibs.v:54]
+INFO: [Synth 8-4471] merging register 'calcDistancesHW_fg8j_U2/opcode_buf1_reg[1:0]' into 'calcDistancesHW_fg8j_U1/opcode_buf1_reg[1:0]' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fg8j.v:62]
+INFO: [Synth 8-4471] merging register 'calcDistancesHW_fg8j_U3/opcode_buf1_reg[1:0]' into 'calcDistancesHW_fg8j_U1/opcode_buf1_reg[1:0]' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fg8j.v:62]
+INFO: [Synth 8-4471] merging register 'calcDistancesHW_fg8j_U4/opcode_buf1_reg[1:0]' into 'calcDistancesHW_fg8j_U1/opcode_buf1_reg[1:0]' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fg8j.v:62]
+INFO: [Synth 8-4471] merging register 'calcDistancesHW_fg8j_U5/opcode_buf1_reg[1:0]' into 'calcDistancesHW_fg8j_U1/opcode_buf1_reg[1:0]' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fg8j.v:62]
+INFO: [Synth 8-4471] merging register 'calcDistancesHW_fg8j_U6/opcode_buf1_reg[1:0]' into 'calcDistancesHW_fg8j_U1/opcode_buf1_reg[1:0]' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fg8j.v:62]
+INFO: [Synth 8-4471] merging register 'calcDistancesHW_fg8j_U7/opcode_buf1_reg[1:0]' into 'calcDistancesHW_fg8j_U1/opcode_buf1_reg[1:0]' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fg8j.v:62]
+INFO: [Synth 8-4471] merging register 'calcDistancesHW_fg8j_U8/opcode_buf1_reg[1:0]' into 'calcDistancesHW_fg8j_U1/opcode_buf1_reg[1:0]' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fg8j.v:62]
+INFO: [Synth 8-4471] merging register 'calcDistancesHW_fg8j_U11/opcode_buf1_reg[1:0]' into 'calcDistancesHW_fg8j_U10/opcode_buf1_reg[1:0]' [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ipshared/3186/hdl/verilog/calcDistancesHW_fg8j.v:62]
+INFO: [Synth 8-5544] ROM "data361" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\calcDistancesHW_fibs_U24/calcDistancesHW_ap_fmul_1_max_dsp_32_u/U0 /i_synth/\MULT.OP/OP/RESULT_REG.NORMAL.sign_op_reg )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\calcDistancesHW_fibs_U23/calcDistancesHW_ap_fmul_1_max_dsp_32_u/U0 /i_synth/\MULT.OP/OP/RESULT_REG.NORMAL.sign_op_reg )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\calcDistancesHW_fibs_U22/calcDistancesHW_ap_fmul_1_max_dsp_32_u/U0 /i_synth/\MULT.OP/OP/RESULT_REG.NORMAL.sign_op_reg )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\calcDistancesHW_fibs_U21/calcDistancesHW_ap_fmul_1_max_dsp_32_u/U0 /i_synth/\MULT.OP/OP/RESULT_REG.NORMAL.sign_op_reg )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\calcDistancesHW_fibs_U19/calcDistancesHW_ap_fmul_1_max_dsp_32_u/U0 /i_synth/\MULT.OP/OP/RESULT_REG.NORMAL.sign_op_reg )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\calcDistancesHW_fibs_U18/calcDistancesHW_ap_fmul_1_max_dsp_32_u/U0 /i_synth/\MULT.OP/OP/RESULT_REG.NORMAL.sign_op_reg )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\calcDistancesHW_fibs_U17/calcDistancesHW_ap_fmul_1_max_dsp_32_u/U0 /i_synth/\MULT.OP/OP/RESULT_REG.NORMAL.sign_op_reg )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\calcDistancesHW_fibs_U20/calcDistancesHW_ap_fmul_1_max_dsp_32_u/U0 /i_synth/\MULT.OP/OP/RESULT_REG.NORMAL.sign_op_reg )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/tmp_8_16_reg_2665_reg[31]' (FDE) to 'inst/i_5_0/tmp_8_15_reg_2660_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/tmp_8_15_reg_2660_reg[31]' (FDE) to 'inst/i_5_0/tmp_8_17_reg_2670_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_16_reg_2665_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_15_reg_2660_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_15_reg_2660_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_17_reg_2670_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_16_reg_2665_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_15_reg_2660_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_15_reg_2660_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_17_reg_2670_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_16_reg_2665_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_15_reg_2660_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_15_reg_2660_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_17_reg_2670_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter6_tmp_8_16_reg_2665_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter6_tmp_8_15_reg_2660_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter6_tmp_8_15_reg_2660_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter6_tmp_8_17_reg_2670_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter7_tmp_8_16_reg_2665_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter7_tmp_8_15_reg_2660_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter7_tmp_8_15_reg_2660_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter7_tmp_8_17_reg_2670_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter8_tmp_8_16_reg_2665_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter8_tmp_8_15_reg_2660_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter8_tmp_8_15_reg_2660_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter8_tmp_8_17_reg_2670_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter9_tmp_8_16_reg_2665_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter9_tmp_8_15_reg_2660_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/tmp_8_s_reg_2624_reg[31]' (FDE) to 'inst/i_5_0/tmp_8_10_reg_2629_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter9_tmp_8_15_reg_2660_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter9_tmp_8_17_reg_2670_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/tmp_8_9_reg_2619_reg[31]' (FDE) to 'inst/i_5_0/tmp_8_10_reg_2629_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter10_tmp_8_16_reg_2665_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter10_tmp_8_15_reg_2660_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_s_reg_2624_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_9_reg_2619_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/tmp_8_7_reg_2609_reg[31]' (FDE) to 'inst/i_5_0/tmp_8_6_reg_2604_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter10_tmp_8_15_reg_2660_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter10_tmp_8_17_reg_2670_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_9_reg_2619_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_10_reg_2629_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/tmp_8_8_reg_2614_reg[31]' (FDE) to 'inst/i_5_0/tmp_8_10_reg_2629_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter11_tmp_8_16_reg_2665_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter11_tmp_8_15_reg_2660_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_s_reg_2624_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_9_reg_2619_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\tmp_8_10_reg_2629_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_7_reg_2609_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_6_reg_2604_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/tmp_8_6_reg_2604_reg[31]' (FDE) to 'inst/i_5_0/tmp_8_5_reg_2599_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter11_tmp_8_15_reg_2660_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter11_tmp_8_17_reg_2670_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_9_reg_2619_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_10_reg_2629_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter12_tmp_8_16_reg_2665_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter12_tmp_8_15_reg_2660_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_s_reg_2624_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_9_reg_2619_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_7_reg_2609_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_6_reg_2604_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_6_reg_2604_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_5_reg_2599_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/tmp_8_5_reg_2599_reg[31]' (FDE) to 'inst/i_5_0/tmp_8_4_reg_2594_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter12_tmp_8_15_reg_2660_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter12_tmp_8_17_reg_2670_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_9_reg_2619_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_10_reg_2629_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter13_tmp_8_16_reg_2665_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter13_tmp_8_15_reg_2660_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter6_tmp_8_s_reg_2624_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter6_tmp_8_9_reg_2619_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_7_reg_2609_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_6_reg_2604_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_6_reg_2604_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_5_reg_2599_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_5_reg_2599_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_4_reg_2594_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/tmp_8_4_reg_2594_reg[31]' (FDE) to 'inst/i_5_0/tmp_8_3_reg_2589_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter13_tmp_8_15_reg_2660_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter13_tmp_8_17_reg_2670_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter6_tmp_8_9_reg_2619_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter6_tmp_8_10_reg_2629_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter14_tmp_8_16_reg_2665_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter14_tmp_8_15_reg_2660_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter7_tmp_8_s_reg_2624_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter7_tmp_8_9_reg_2619_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter6_tmp_8_7_reg_2609_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter6_tmp_8_6_reg_2604_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_6_reg_2604_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_5_reg_2599_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_5_reg_2599_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_4_reg_2594_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_4_reg_2594_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_3_reg_2589_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter14_tmp_8_15_reg_2660_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter14_tmp_8_17_reg_2670_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter7_tmp_8_9_reg_2619_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter7_tmp_8_10_reg_2629_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter15_tmp_8_16_reg_2665_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter15_tmp_8_15_reg_2660_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter8_tmp_8_s_reg_2624_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter8_tmp_8_9_reg_2619_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/tmp_8_3_reg_2589_reg[31]' (FDE) to 'inst/i_5_0/tmp_8_2_reg_2584_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter7_tmp_8_7_reg_2609_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter7_tmp_8_6_reg_2604_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter6_tmp_8_6_reg_2604_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter6_tmp_8_5_reg_2599_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_5_reg_2599_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_4_reg_2594_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_4_reg_2594_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_3_reg_2589_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter15_tmp_8_15_reg_2660_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter15_tmp_8_17_reg_2670_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter8_tmp_8_9_reg_2619_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter8_tmp_8_10_reg_2629_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/tmp_8_2_reg_2584_reg[31]' (FDE) to 'inst/i_5_0/tmp_8_1_reg_2579_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter16_tmp_8_16_reg_2665_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter16_tmp_8_15_reg_2660_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter9_tmp_8_s_reg_2624_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter9_tmp_8_9_reg_2619_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_3_reg_2589_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_1_reg_2579_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter8_tmp_8_7_reg_2609_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter8_tmp_8_6_reg_2604_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter7_tmp_8_6_reg_2604_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter7_tmp_8_5_reg_2599_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter6_tmp_8_5_reg_2599_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter6_tmp_8_4_reg_2594_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_4_reg_2594_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_3_reg_2589_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter16_tmp_8_15_reg_2660_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter16_tmp_8_17_reg_2670_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter9_tmp_8_9_reg_2619_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter9_tmp_8_10_reg_2629_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_2_reg_2584_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_1_reg_2579_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/tmp_8_1_reg_2579_reg[31]' (FDE) to 'inst/i_5_0/tmp_8_reg_2574_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter17_tmp_8_16_reg_2665_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter17_tmp_8_15_reg_2660_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter10_tmp_8_s_reg_2624_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter10_tmp_8_9_reg_2619_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_3_reg_2589_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_2_reg_2584_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter17_tmp_8_15_reg_2660_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter17_tmp_8_17_reg_2670_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter10_tmp_8_9_reg_2619_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter10_tmp_8_10_reg_2629_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\tmp_8_reg_2574_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter18_tmp_8_16_reg_2665_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter18_tmp_8_17_reg_2670_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter11_tmp_8_s_reg_2624_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter11_tmp_8_10_reg_2629_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_26_reg_2762_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter3_tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter3_tmp_8_8_reg_2614_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter3_tmp_8_10_reg_2629_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter3_tmp_8_1_reg_2579_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter6_tmp_8_26_reg_2762_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_8_reg_2614_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_10_reg_2629_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter3_tmp_8_1_reg_2579_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_2_reg_2584_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_2_reg_2584_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter5_tmp_8_3_reg_2589_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_2_reg_2584_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter7_tmp_8_26_reg_2762_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter5_tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter5_tmp_8_8_reg_2614_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter5_tmp_8_10_reg_2629_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_2_reg_2584_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter8_tmp_8_26_reg_2762_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter6_tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter6_tmp_8_8_reg_2614_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter6_tmp_8_10_reg_2629_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_2_reg_2584_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter6_tmp_8_4_reg_2594_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter6_tmp_8_4_reg_2594_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter9_tmp_8_26_reg_2762_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter7_tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter7_tmp_8_8_reg_2614_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter7_tmp_8_10_reg_2629_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter6_tmp_8_4_reg_2594_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter7_tmp_8_5_reg_2599_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter7_tmp_8_5_reg_2599_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter10_tmp_8_26_reg_2762_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter8_tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter8_tmp_8_8_reg_2614_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter8_tmp_8_10_reg_2629_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter7_tmp_8_5_reg_2599_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter8_tmp_8_6_reg_2604_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter8_tmp_8_6_reg_2604_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter11_tmp_8_26_reg_2762_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter9_tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter8_tmp_8_6_reg_2604_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter9_tmp_8_7_reg_2609_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter9_tmp_8_7_reg_2609_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter9_tmp_8_8_reg_2614_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter9_tmp_8_10_reg_2629_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter12_tmp_8_26_reg_2762_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter10_tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter10_tmp_8_10_reg_2629_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter13_tmp_8_26_reg_2762_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter11_tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter11_tmp_8_10_reg_2629_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter14_tmp_8_26_reg_2762_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter12_tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter12_tmp_8_10_reg_2629_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter15_tmp_8_26_reg_2762_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter13_tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter16_tmp_8_26_reg_2762_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter14_tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/i_5_0/ap_pipeline_reg_pp2_iter17_tmp_8_26_reg_2762_reg[31]' (FDE) to 'inst/i_5_0/ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31]'
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter15_tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter16_tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter17_tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter18_tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter19_tmp_8_17_reg_2670_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_0/\ap_pipeline_reg_pp2_iter4_tmp_8_26_reg_2762_reg[31] )
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[2].pipe_reg[2][0]) is unused and will be removed from module floating_point_v7_1_3_viv__1.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.NORM_RND/FULL_USAGE_DSP.LOD/NORM_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__1.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[2].pipe_reg[2][0]) is unused and will be removed from module floating_point_v7_1_3_viv__2.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.NORM_RND/FULL_USAGE_DSP.LOD/NORM_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__2.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[2].pipe_reg[2][0]) is unused and will be removed from module floating_point_v7_1_3_viv__3.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.NORM_RND/FULL_USAGE_DSP.LOD/NORM_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__3.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[2].pipe_reg[2][0]) is unused and will be removed from module floating_point_v7_1_3_viv__4.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.NORM_RND/FULL_USAGE_DSP.LOD/NORM_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__4.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[2].pipe_reg[2][0]) is unused and will be removed from module floating_point_v7_1_3_viv__5.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.NORM_RND/FULL_USAGE_DSP.LOD/NORM_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__5.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[2].pipe_reg[2][0]) is unused and will be removed from module floating_point_v7_1_3_viv__6.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.NORM_RND/FULL_USAGE_DSP.LOD/NORM_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__6.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[2].pipe_reg[2][0]) is unused and will be removed from module floating_point_v7_1_3_viv__7.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.NORM_RND/FULL_USAGE_DSP.LOD/NORM_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__7.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[2].pipe_reg[2][0]) is unused and will be removed from module floating_point_v7_1_3_viv__8.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.NORM_RND/FULL_USAGE_DSP.LOD/NORM_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__8.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[2].pipe_reg[2][0]) is unused and will be removed from module floating_point_v7_1_3_viv__9.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.NORM_RND/FULL_USAGE_DSP.LOD/NORM_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__9.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[2].pipe_reg[2][0]) is unused and will be removed from module floating_point_v7_1_3_viv__10.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.NORM_RND/FULL_USAGE_DSP.LOD/NORM_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__10.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[2].pipe_reg[2][0]) is unused and will be removed from module floating_point_v7_1_3_viv__11.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.NORM_RND/FULL_USAGE_DSP.LOD/NORM_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__11.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[2].pipe_reg[2][0]) is unused and will be removed from module floating_point_v7_1_3_viv.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.NORM_RND/FULL_USAGE_DSP.LOD/NORM_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv.
+INFO: [Synth 8-3332] Sequential element (MULT.OP/OP/RESULT_REG.NORMAL.sign_op_reg) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized3__1.
+INFO: [Synth 8-3332] Sequential element (MULT.OP/OP/RESULT_REG.NORMAL.sign_op_reg) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized3__2.
+INFO: [Synth 8-3332] Sequential element (MULT.OP/OP/RESULT_REG.NORMAL.sign_op_reg) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized3__3.
+INFO: [Synth 8-3332] Sequential element (MULT.OP/OP/RESULT_REG.NORMAL.sign_op_reg) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized3__4.
+INFO: [Synth 8-3332] Sequential element (MULT.OP/OP/RESULT_REG.NORMAL.sign_op_reg) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized3__5.
+INFO: [Synth 8-3332] Sequential element (MULT.OP/OP/RESULT_REG.NORMAL.sign_op_reg) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized3__6.
+INFO: [Synth 8-3332] Sequential element (MULT.OP/OP/RESULT_REG.NORMAL.sign_op_reg) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized3__7.
+INFO: [Synth 8-3332] Sequential element (MULT.OP/OP/RESULT_REG.NORMAL.sign_op_reg) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized3.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_2/\calcDistancesHW_fjbC_U25/calcDistancesHW_ap_fsqrt_8_no_dsp_32_u/U0 /i_synth/\SQRT_OP.SPD.OP/i_mant_calc.MANT_SQRT/RT[3].Q_DEL/i_pipe/opt_has_pipe.first_q_reg[4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_2/\tmp_5_reg_1633_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_2/\tmp_7_reg_1645_reg[0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (inst/i_5_2/\tmp_s_reg_1652_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_2/\tmp_11_reg_1659_reg[0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (inst/i_5_2/\tmp_13_reg_1666_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_2/\tmp_15_reg_1673_reg[0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (inst/i_5_2/\tmp_17_reg_1680_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_2/\tmp_19_reg_1687_reg[0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (inst/i_5_2/\tmp_21_reg_1694_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_2/\tmp_7_reg_1645_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_2/\tmp_s_reg_1652_reg[1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (inst/i_5_2/\tmp_11_reg_1659_reg[1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (inst/i_5_2/\tmp_13_reg_1666_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_2/\tmp_15_reg_1673_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_2/\tmp_17_reg_1680_reg[1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (inst/i_5_2/\tmp_19_reg_1687_reg[1] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (inst/i_5_2/\tmp_21_reg_1694_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_2/\tmp_5_reg_1633_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_2/\tmp_7_reg_1645_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (inst/i_5_2/\tmp_s_reg_1652_reg[2] )
+INFO: [Common 17-14] Message 'Synth 8-3333' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[2].pipe_reg[2][0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized5.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[3].pipe_reg[3][0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized5.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[4].pipe_reg[4][0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized5.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[5].pipe_reg[5][0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized5.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[6].pipe_reg[6][0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized5.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[7].pipe_reg[7][0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized5.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[8].pipe_reg[8][0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized5.
+INFO: [Synth 8-3332] Sequential element (SQRT_OP.SPD.OP/i_mant_calc.MANT_SQRT/RT[3].Q_DEL/i_pipe/opt_has_pipe.first_q_reg[4]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized5.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[2].pipe_reg[2][0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized1__1.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.NORM_RND/FULL_USAGE_DSP.LOD/NORM_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized1__1.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[2].pipe_reg[2][0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized1__2.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.NORM_RND/FULL_USAGE_DSP.LOD/NORM_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized1__2.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[2].pipe_reg[2][0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized1__3.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.NORM_RND/FULL_USAGE_DSP.LOD/NORM_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized1__3.
+INFO: [Synth 8-3332] Sequential element (i_nd_to_rdy/opt_has_pipe.i_pipe[2].pipe_reg[2][0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized1.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.NORM_RND/FULL_USAGE_DSP.LOD/NORM_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized1.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/B_SIGN_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized1__1.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/B_SIGN_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized1__2.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/B_SIGN_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized1__3.
+INFO: [Synth 8-3332] Sequential element (ADDSUB_OP.ADDSUB/SPEED_OP.DSP.OP/DSP48E1_BODY.EXP/B_SIGN_DELAY/i_pipe/opt_has_pipe.first_q_reg[0]) is unused and will be removed from module floating_point_v7_1_3_viv__parameterized1.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:46 ; elapsed = 00:00:47 . Memory (MB): peak = 1764.074 ; gain = 862.945 ; free physical = 19793 ; free virtual = 45007
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++------+---------------------+------------+----------+
+|      |RTL Partition        |Replication |Instances |
++------+---------------------+------------+----------+
+|1     |calcDistancesHW__GB0 |           1|     26485|
+|2     |calcDistancesHW__GB1 |           1|     11475|
+|3     |calcDistancesHW__GB2 |           1|     10589|
++------+---------------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:51 ; elapsed = 00:00:52 . Memory (MB): peak = 1764.074 ; gain = 862.945 ; free physical = 20482 ; free virtual = 45697
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:54 ; elapsed = 00:00:55 . Memory (MB): peak = 1796.074 ; gain = 894.945 ; free physical = 20413 ; free virtual = 45632
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++------+---------------------+------------+----------+
+|      |RTL Partition        |Replication |Instances |
++------+---------------------+------------+----------+
+|1     |calcDistancesHW__GB0 |           1|     26485|
+|2     |calcDistancesHW__GB1 |           1|     11475|
+|3     |calcDistancesHW__GB2 |           1|     10589|
++------+---------------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_0_U/calcDistancesHW_dbkb_ram_U/ram_reg_0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_0_U/calcDistancesHW_dbkb_ram_U/ram_reg_0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_0_U/calcDistancesHW_dbkb_ram_U/ram_reg_1 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_0_U/calcDistancesHW_dbkb_ram_U/ram_reg_1 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_0_U/calcDistancesHW_dbkb_ram_U/ram_reg_2 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_0_U/calcDistancesHW_dbkb_ram_U/ram_reg_2 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_0_U/calcDistancesHW_dbkb_ram_U/ram_reg_3 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_0_U/calcDistancesHW_dbkb_ram_U/ram_reg_3 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_0_U/calcDistancesHW_dbkb_ram_U/ram_reg_4 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_0_U/calcDistancesHW_dbkb_ram_U/ram_reg_4 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_0_U/calcDistancesHW_dbkb_ram_U/ram_reg_5 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_0_U/calcDistancesHW_dbkb_ram_U/ram_reg_5 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_0_U/calcDistancesHW_dbkb_ram_U/ram_reg_6 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_0_U/calcDistancesHW_dbkb_ram_U/ram_reg_6 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_0_U/calcDistancesHW_dbkb_ram_U/ram_reg_7 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_0_U/calcDistancesHW_dbkb_ram_U/ram_reg_7 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_1_U/calcDistancesHW_dbkb_ram_U/ram_reg_0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_1_U/calcDistancesHW_dbkb_ram_U/ram_reg_0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_1_U/calcDistancesHW_dbkb_ram_U/ram_reg_1 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_1_U/calcDistancesHW_dbkb_ram_U/ram_reg_1 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_1_U/calcDistancesHW_dbkb_ram_U/ram_reg_2 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_1_U/calcDistancesHW_dbkb_ram_U/ram_reg_2 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_1_U/calcDistancesHW_dbkb_ram_U/ram_reg_3 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_1_U/calcDistancesHW_dbkb_ram_U/ram_reg_3 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_1_U/calcDistancesHW_dbkb_ram_U/ram_reg_4 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_1_U/calcDistancesHW_dbkb_ram_U/ram_reg_4 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_1_U/calcDistancesHW_dbkb_ram_U/ram_reg_5 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_1_U/calcDistancesHW_dbkb_ram_U/ram_reg_5 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_1_U/calcDistancesHW_dbkb_ram_U/ram_reg_6 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_1_U/calcDistancesHW_dbkb_ram_U/ram_reg_6 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_1_U/calcDistancesHW_dbkb_ram_U/ram_reg_7 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_1_U/calcDistancesHW_dbkb_ram_U/ram_reg_7 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_2_U/calcDistancesHW_dbkb_ram_U/ram_reg_0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_2_U/calcDistancesHW_dbkb_ram_U/ram_reg_0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_2_U/calcDistancesHW_dbkb_ram_U/ram_reg_1 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_2_U/calcDistancesHW_dbkb_ram_U/ram_reg_1 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_2_U/calcDistancesHW_dbkb_ram_U/ram_reg_2 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_2_U/calcDistancesHW_dbkb_ram_U/ram_reg_2 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_2_U/calcDistancesHW_dbkb_ram_U/ram_reg_3 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_2_U/calcDistancesHW_dbkb_ram_U/ram_reg_3 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_2_U/calcDistancesHW_dbkb_ram_U/ram_reg_4 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_2_U/calcDistancesHW_dbkb_ram_U/ram_reg_4 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_2_U/calcDistancesHW_dbkb_ram_U/ram_reg_5 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_2_U/calcDistancesHW_dbkb_ram_U/ram_reg_5 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_2_U/calcDistancesHW_dbkb_ram_U/ram_reg_6 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_2_U/calcDistancesHW_dbkb_ram_U/ram_reg_6 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_2_U/calcDistancesHW_dbkb_ram_U/ram_reg_7 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_2_U/calcDistancesHW_dbkb_ram_U/ram_reg_7 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_3_U/calcDistancesHW_dbkb_ram_U/ram_reg_0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_3_U/calcDistancesHW_dbkb_ram_U/ram_reg_0 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_3_U/calcDistancesHW_dbkb_ram_U/ram_reg_1 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_3_U/calcDistancesHW_dbkb_ram_U/ram_reg_1 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_3_U/calcDistancesHW_dbkb_ram_U/ram_reg_2 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_3_U/calcDistancesHW_dbkb_ram_U/ram_reg_2 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_3_U/calcDistancesHW_dbkb_ram_U/ram_reg_3 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_3_U/calcDistancesHW_dbkb_ram_U/ram_reg_3 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_3_U/calcDistancesHW_dbkb_ram_U/ram_reg_4 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_3_U/calcDistancesHW_dbkb_ram_U/ram_reg_4 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_3_U/calcDistancesHW_dbkb_ram_U/ram_reg_5 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_3_U/calcDistancesHW_dbkb_ram_U/ram_reg_5 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_3_U/calcDistancesHW_dbkb_ram_U/ram_reg_6 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_3_U/calcDistancesHW_dbkb_ram_U/ram_reg_6 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_3_U/calcDistancesHW_dbkb_ram_U/ram_reg_7 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/data_hw_tmp_3_U/calcDistancesHW_dbkb_ram_U/ram_reg_7 (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+INFO: [Synth 8-4480] The timing for the instance inst/dists_hw_tmp_U/calcDistancesHW_dfYi_ram_U/ram_reg (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:00 ; elapsed = 00:01:01 . Memory (MB): peak = 1848.215 ; gain = 947.086 ; free physical = 20386 ; free virtual = 45603
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:01 ; elapsed = 00:01:02 . Memory (MB): peak = 1848.215 ; gain = 947.086 ; free physical = 20412 ; free virtual = 45629
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:01 ; elapsed = 00:01:02 . Memory (MB): peak = 1848.215 ; gain = 947.086 ; free physical = 20413 ; free virtual = 45629
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:03 ; elapsed = 00:01:04 . Memory (MB): peak = 1848.215 ; gain = 947.086 ; free physical = 20429 ; free virtual = 45648
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:03 ; elapsed = 00:01:04 . Memory (MB): peak = 1848.215 ; gain = 947.086 ; free physical = 20429 ; free virtual = 45648
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:03 ; elapsed = 00:01:04 . Memory (MB): peak = 1848.215 ; gain = 947.086 ; free physical = 20429 ; free virtual = 45648
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:03 ; elapsed = 00:01:04 . Memory (MB): peak = 1848.215 ; gain = 947.086 ; free physical = 20429 ; free virtual = 45648
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----------+------+
+|      |Cell       |Count |
++------+-----------+------+
+|1     |CARRY4     |    48|
+|2     |DSP48E1    |    16|
+|3     |DSP48E1_1  |    16|
+|4     |DSP48E1_2  |     8|
+|5     |DSP48E1_3  |     8|
+|6     |DSP48E1_4  |     8|
+|7     |LUT1       |   101|
+|8     |LUT2       |   315|
+|9     |LUT3       |  2343|
+|10    |LUT4       |  1309|
+|11    |LUT5       |  1713|
+|12    |LUT6       |  2274|
+|13    |MUXCY      |  1479|
+|14    |RAMB36E1   |    32|
+|15    |RAMB36E1_1 |     1|
+|16    |SRL16E     |   509|
+|17    |SRLC32E    |   423|
+|18    |XORCY      |   730|
+|19    |FDE        |   176|
+|20    |FDRE       | 10238|
+|21    |FDSE       |     1|
++------+-----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:03 ; elapsed = 00:01:04 . Memory (MB): peak = 1848.215 ; gain = 947.086 ; free physical = 20429 ; free virtual = 45648
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 38 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:50 ; elapsed = 00:00:53 . Memory (MB): peak = 1848.215 ; gain = 284.027 ; free physical = 20429 ; free virtual = 45648
+Synthesis Optimization Complete : Time (s): cpu = 00:01:03 ; elapsed = 00:01:04 . Memory (MB): peak = 1848.223 ; gain = 947.094 ; free physical = 20429 ; free virtual = 45648
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 2522 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ip/zybo_calcDistancesHW_1_0/constraints/calcDistancesHW_ooc.xdc] for cell 'inst'
+INFO: [Vivado 12-4761] HD.CLK_SRC property is set on port ap_clk. The net connecting to the port drives either clock PIN or hierarchical black box. Use the create_clock constraint to create a clock on this port prior to setting HD.CLK_SRC.  [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ip/zybo_calcDistancesHW_1_0/constraints/calcDistancesHW_ooc.xdc:6]
+Finished Parsing XDC File [/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.srcs/sources_1/bd/zybo/ip/zybo_calcDistancesHW_1_0/constraints/calcDistancesHW_ooc.xdc] for cell 'inst'
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 596 instances were transformed.
+  (MUXCY,XORCY) => CARRY4: 410 instances
+  FDE => FDRE: 176 instances
+  SRLC32E => SRL16E: 10 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+535 Infos, 138 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:02 ; elapsed = 00:01:02 . Memory (MB): peak = 1880.230 ; gain = 727.016 ; free physical = 20441 ; free virtual = 45657
+INFO: [Common 17-1381] The checkpoint '/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_calcDistancesHW_1_0_synth_1/zybo_calcDistancesHW_1_0.dcp' has been generated.

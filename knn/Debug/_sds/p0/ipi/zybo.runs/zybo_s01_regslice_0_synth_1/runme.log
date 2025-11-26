@@ -1,0 +1,16 @@
+
+*** Running vivado
+    with args -log zybo_s01_regslice_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source zybo_s01_regslice_0.tcl
+
+
+
+****** Vivado v2016.4_sdx (64-bit)
+  **** SW Build 1806307 on Thu Mar  9 15:24:27 MST 2017
+  **** IP Build 1759159 on Thu Jan 26 07:31:30 MST 2017
+    ** Copyright 1986-2016 Xilinx, Inc. All Rights Reserved.
+
+Sourcing tcl script '/opt/Xilinx/SDx/2016.4/Vivado/scripts/init.tcl'
+0 Beta devices matching pattern found, 0 enabled.
+Loaded SDSoC Platform Tcl Library
+source zybo_s01_regslice_0.tcl -notrace
+INFO: [IP_Flow 19-4838] Using cached IP synthesis design for IP zybo_s01_regslice_0, cache-ID = 7109470193e160d3.

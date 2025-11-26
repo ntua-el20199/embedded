@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2016.4_sdx (64-bit)
+# SW Build 1806307 on Thu Mar  9 15:24:27 MST 2017
+# IP Build 1759159 on Thu Jan 26 07:31:30 MST 2017
+# Start of session at: Thu Nov 27 01:33:27 2025
+# Process ID: 31862
+# Current directory: /home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_xbar_1_synth_1
+# Command line: vivado -log zybo_xbar_1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source zybo_xbar_1.tcl
+# Log file: /home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_xbar_1_synth_1/zybo_xbar_1.vds
+# Journal file: /home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_xbar_1_synth_1/vivado.jou
+#-----------------------------------------------------------
+source zybo_xbar_1.tcl -notrace

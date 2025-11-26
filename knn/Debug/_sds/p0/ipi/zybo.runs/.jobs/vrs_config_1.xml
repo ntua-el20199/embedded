@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="zybo_m02_regslice_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_m02_regslice_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_m00_data_fifo_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_m00_data_fifo_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_s00_regslice_1_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_s00_regslice_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_m00_regslice_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_m00_regslice_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_m01_regslice_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_m01_regslice_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_m00_regslice_1_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_m00_regslice_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_s01_regslice_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_s01_regslice_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_xlconcat_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_xlconcat_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_ps7_irq_const_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_ps7_irq_const_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_s00_data_fifo_1_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_s00_data_fifo_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_dm_1_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_dm_1_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_calcDistancesHW_1_if_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_calcDistancesHW_1_if_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_proc_sys_reset_3_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_proc_sys_reset_3_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_calcDistancesHW_1_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_calcDistancesHW_1_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_s01_data_fifo_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_s01_data_fifo_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_proc_sys_reset_2_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_proc_sys_reset_2_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_proc_sys_reset_1_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_proc_sys_reset_1_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_proc_sys_reset_0_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_proc_sys_reset_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_auto_pc_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_auto_pc_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_auto_pc_1_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_auto_pc_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_ps7_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_ps7_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_acp_axcache_0xE_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_acp_axcache_0xE_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_xbar_1_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_xbar_1_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_s00_regslice_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_s00_regslice_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_s00_data_fifo_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_s00_data_fifo_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_xbar_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_xbar_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="zybo_dm_0_0_synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_dm_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="synth_1" LaunchDir="/home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado">
+		<Parent Id="zybo_m02_regslice_0_synth_1"/>
+		<Parent Id="zybo_m00_data_fifo_0_synth_1"/>
+		<Parent Id="zybo_s00_regslice_1_synth_1"/>
+		<Parent Id="zybo_m00_regslice_0_synth_1"/>
+		<Parent Id="zybo_m01_regslice_0_synth_1"/>
+		<Parent Id="zybo_m00_regslice_1_synth_1"/>
+		<Parent Id="zybo_s01_regslice_0_synth_1"/>
+		<Parent Id="zybo_xlconcat_0_synth_1"/>
+		<Parent Id="zybo_ps7_irq_const_0_synth_1"/>
+		<Parent Id="zybo_s00_data_fifo_1_synth_1"/>
+		<Parent Id="zybo_dm_1_0_synth_1"/>
+		<Parent Id="zybo_calcDistancesHW_1_if_0_synth_1"/>
+		<Parent Id="zybo_proc_sys_reset_3_0_synth_1"/>
+		<Parent Id="zybo_calcDistancesHW_1_0_synth_1"/>
+		<Parent Id="zybo_s01_data_fifo_0_synth_1"/>
+		<Parent Id="zybo_proc_sys_reset_2_0_synth_1"/>
+		<Parent Id="zybo_proc_sys_reset_1_0_synth_1"/>
+		<Parent Id="zybo_proc_sys_reset_0_0_synth_1"/>
+		<Parent Id="zybo_auto_pc_0_synth_1"/>
+		<Parent Id="zybo_auto_pc_1_synth_1"/>
+		<Parent Id="zybo_ps7_0_synth_1"/>
+		<Parent Id="zybo_acp_axcache_0xE_0_synth_1"/>
+		<Parent Id="zybo_xbar_1_synth_1"/>
+		<Parent Id="zybo_s00_regslice_0_synth_1"/>
+		<Parent Id="zybo_s00_data_fifo_0_synth_1"/>
+		<Parent Id="zybo_xbar_0_synth_1"/>
+		<Parent Id="zybo_dm_0_0_synth_1"/>
+	</Run>
+</Runs>
+

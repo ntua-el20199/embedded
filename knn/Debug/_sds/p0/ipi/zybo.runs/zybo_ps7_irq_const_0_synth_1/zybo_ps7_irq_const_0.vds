@@ -1,0 +1,16 @@
+#-----------------------------------------------------------
+# Vivado v2016.4_sdx (64-bit)
+# SW Build 1806307 on Thu Mar  9 15:24:27 MST 2017
+# IP Build 1759159 on Thu Jan 26 07:31:30 MST 2017
+# Start of session at: Thu Nov 27 01:33:10 2025
+# Process ID: 31201
+# Current directory: /home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_ps7_irq_const_0_synth_1
+# Command line: vivado -log zybo_ps7_irq_const_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source zybo_ps7_irq_const_0.tcl
+# Log file: /home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_ps7_irq_const_0_synth_1/zybo_ps7_irq_const_0.vds
+# Journal file: /home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/zybo_ps7_irq_const_0_synth_1/vivado.jou
+#-----------------------------------------------------------
+Sourcing tcl script '/opt/Xilinx/SDx/2016.4/Vivado/scripts/init.tcl'
+0 Beta devices matching pattern found, 0 enabled.
+Loaded SDSoC Platform Tcl Library
+source zybo_ps7_irq_const_0.tcl -notrace
+INFO: [IP_Flow 19-4838] Using cached IP synthesis design for IP zybo_ps7_irq_const_0, cache-ID = 8646f104f725d069.

@@ -1,0 +1,70 @@
+(c) Copyright 2012-2016 Xilinx, Inc. All Rights Reserved.
+#-----------------------------------------------------------
+# Tool version  : sds++ 2016.4 SW Build 1804799 on Mar  8 2017 18:29:12
+# Start time    : Thu Nov 27 01:32:20 EET 2025
+# Command line  : sds++ -o knn.elf ./src/calcDist.o ./src/main.o -dmclkid 1 -sds-sys-config linux -sds-proc a9_0 -sds-pf zybo
+# Log file      : /home/harris/workspace/knn/Debug/_sds/reports/sds.log
+# Journal file  : /home/harris/workspace/knn/Debug/_sds/reports/sds.jou
+# Report file   : /home/harris/workspace/knn/Debug/_sds/reports/sds.rpt
+#-----------------------------------------------------------
+
+# INFO: [SDSoC 0-0] Analyzing object files
+arm-linux-gnueabihf-objcopy -O binary --set-section-flags .xdinfo=alloc --only-section=.xdinfo /home/harris/workspace/knn/Debug/src/calcDist.o /home/harris/workspace/knn/Debug/_sds/.data/xdinfo.xml
+arm-linux-gnueabihf-objcopy -O binary --set-section-flags .xddata=alloc --only-section=.xddata /home/harris/workspace/knn/Debug/src/calcDist.o /home/harris/workspace/knn/Debug/_sds/.data/calcDistancesHW.xml
+arm-linux-gnueabihf-objcopy -O binary --set-section-flags .xdpp=alloc --only-section=.xdpp /home/harris/workspace/knn/Debug/src/calcDist.o /home/harris/workspace/knn/Debug/_sds/.pp/calcDist.ii
+arm-linux-gnueabihf-objcopy -O binary --set-section-flags .xdfcnmap=alloc --only-section=.xdfcnmap /home/harris/workspace/knn/Debug/src/calcDist.o /home/harris/workspace/knn/Debug/_sds/.cdb/calcDistancesHW.fcnmap.xml
+arm-linux-gnueabihf-objcopy -O binary --set-section-flags .xdhlscore=alloc --only-section=.xdhlscore /home/harris/workspace/knn/Debug/src/calcDist.o /home/harris/workspace/knn/Debug/_sds/iprepo/repo/xilinx_com_hls_calcDistancesHW_1_0/xilinx_com_hls_calcDistancesHW_1_0.zip
+unzip -u -o /home/harris/workspace/knn/Debug/_sds/iprepo/repo/xilinx_com_hls_calcDistancesHW_1_0/xilinx_com_hls_calcDistancesHW_1_0.zip -d /home/harris/workspace/knn/Debug/_sds/iprepo/repo/xilinx_com_hls_calcDistancesHW_1_0
+arm-linux-gnueabihf-objcopy -O binary --set-section-flags .xdif=alloc --only-section=.xdif /home/harris/workspace/knn/Debug/src/calcDist.o /home/harris/workspace/knn/Debug/_sds/.cdb/calcDistancesHW_if.xml
+arm-linux-gnueabihf-objcopy -O binary --set-section-flags .xdinfo=alloc --only-section=.xdinfo /home/harris/workspace/knn/Debug/src/main.o /home/harris/workspace/knn/Debug/_sds/.data/xdinfo.xml
+arm-linux-gnueabihf-objcopy -O binary --set-section-flags .xddata=alloc --only-section=.xddata /home/harris/workspace/knn/Debug/src/main.o /home/harris/workspace/knn/Debug/_sds/.data/xddata.xml
+build_xd_ip_db  -sds-pf /opt/Xilinx/SDx/2016.4/platforms/zybo/hw/zybo.hpfm  -ip /home/harris/workspace/knn/Debug/_sds/iprepo/repo/xilinx_com_hls_calcDistancesHW_1_0  -o /home/harris/workspace/knn/Debug/_sds/.cdb/xd_ip_db.xml  
+# INFO: [SDSoC 0-0] Generating data motion network
+llvm-link -o /home/harris/workspace/knn/Debug/_sds/.llvm/sds_all.o /home/harris/workspace/knn/Debug/_sds/.llvm/./src/calcDist.s /home/harris/workspace/knn/Debug/_sds/.llvm/./src/main.s
+cd /home/harris/workspace/knn/Debug/_sds/.llvm
+cd /home/harris/workspace/knn/Debug/_sds/.llvm
+XidanePass  --platform zybo  --dmclkid 1  --repo /home/harris/workspace/knn/Debug/_sds/.cdb/xd_ip_db.xml  --dmdb /opt/Xilinx/SDx/2016.4/data/DM.db   -os linux -processor cortex-a9  
+cd /home/harris/workspace/knn/Debug
+xsltproc  -o /home/harris/workspace/knn/Debug/_sds/p0/ipi/apsys_acc_info.xml  --stringparam P_XD_IP_REPOS /home/harris/workspace/knn/Debug/_sds/.cdb/xd_ip_db.xml  /opt/Xilinx/SDx/2016.4/scripts/xsd/genAdapterPackagedIpInfo.xsl 
+      /home/harris/workspace/knn/Debug/_sds/.llvm/apsys_0.xml
+cd /home/harris/workspace/knn/Debug
+# INFO: [SDSoC 0-0] Creating block diagram (BD), address map, port information and device registration for partition 0 (this may take a few minutes)
+system_linker -cf-input /home/harris/workspace/knn/Debug/_sds/.llvm/apsys_0.xml -cf-output-dir _sds/p0 -ip-db /home/harris/workspace/knn/Debug/_sds/.cdb/xd_ip_db.xml -ip-repo /home/harris/workspace/knn/Debug/_sds/iprepo/repo -sds-pf /opt/Xilinx/SDx/2016.4/platforms/zybo:linux  -sds-sys-config linux -sds-proc a9_0 -software-only   -target-os linux -sdsoc 
+# INFO: [SDSoC 0-0] Software tracing enabled
+# INFO: [SDSoC 0-0] Rewrite caller functions
+cd /home/harris/workspace/knn/Debug/_sds/swstubs
+arm-linux-gnueabihf-objcopy -O binary --set-section-flags .xdinfo=alloc --only-section=.xdinfo /home/harris/workspace/knn/Debug/src/main.o /home/harris/workspace/knn/Debug/_sds/.data/xdinfo.xml
+arm-linux-gnueabihf-objcopy -O binary --set-section-flags .xddata=alloc --only-section=.xddata /home/harris/workspace/knn/Debug/src/main.o /home/harris/workspace/knn/Debug/_sds/.data/xddata.xml
+arm-linux-gnueabihf-objcopy -O binary --set-section-flags .xdsdata=alloc --only-section=.xdsdata /home/harris/workspace/knn/Debug/src/main.o /home/harris/workspace/knn/Debug/_sds/.data/main.o.xml
+caller_rewrite  -rewrite /home/harris/workspace/knn/Debug/_sds/.llvm/caller0.cfrewrite  -o /home/harris/workspace/knn/Debug/_sds/swstubs/main.cpp  /home/harris/workspace/knn/Debug/_sds/swstubs/unix_main.cpp  --  -c  -I/home/harris/workspace/knn/src -I/home/harris/workspace/knn/src -Wall -O0 -g -fmessage-length=0 -MMD -MP -D __SDSCC__  -target arm-linux-gnueabihf -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -O0 -g -w    -I /opt/Xilinx/SDx/2016.4/aarch32-linux/include  -I /opt/Xilinx/SDx/2016.4/Vivado_HLS/include   -I/opt/Xilinx/SDx/2016.4/SDK/gnu/aarch32/lin/gcc-arm-linux-gnueabi/arm-linux-gnueabihf/include/c++/5.2.1 -I/opt/Xilinx/SDx/2016.4/SDK/gnu/aarch32/lin/gcc-arm-linux-gnueabi/arm-linux-gnueabihf/include/c++/5.2.1/arm-linux-gnueabihf -I/opt/Xilinx/SDx/2016.4/SDK/gnu/aarch32/lin/gcc-arm-linux-gnueabi/arm-linux-gnueabihf/include/c++/5.2.1/backward -I/opt/Xilinx/SDx/2016.4/SDK/gnu/aarch32/lin/gcc-arm-linux-gnueabi/lib/gcc/arm-linux-gnueabihf/5.2.1/include -I/opt/Xilinx/SDx/2016.4/SDK/gnu/aarch32/lin/gcc-arm-linux-gnueabi/lib/gcc/arm-linux-gnueabihf/5.2.1/include-fixed -I/opt/Xilinx/SDx/2016.4/SDK/gnu/aarch32/lin/gcc-arm-linux-gnueabi/arm-linux-gnueabihf/include -I/opt/Xilinx/SDx/2016.4/SDK/gnu/aarch32/lin/gcc-arm-linux-gnueabi/arm-linux-gnueabihf/libc/usr/include
+# INFO: [SDSoC 0-0] Compile caller rewrite file /home/harris/workspace/knn/Debug/_sds/swstubs/main.cpp
+arm-linux-gnueabihf-g++  -c /home/harris/workspace/knn/Debug/_sds/swstubs/main.cpp  -I/home/harris/workspace/knn/src -I/home/harris/workspace/knn/src -Wall -O0 -g -fmessage-length=0 -MMD -MP -D __SDSCC__      -I /opt/Xilinx/SDx/2016.4/aarch32-linux/include  -I /opt/Xilinx/SDx/2016.4/Vivado_HLS/include  -o /home/harris/workspace/knn/Debug/_sds/swstubs/main.o
+cd /home/harris/workspace/knn/Debug
+# INFO: [SDSoC 0-0] Prepare hardware access API functions
+cd /home/harris/workspace/knn/Debug
+# INFO: [SDSoC 0-0] Create accelerator stub functions
+cd /home/harris/workspace/knn/Debug/_sds/swstubs
+stub_gen  -func calcDistancesHW  -stub /home/harris/workspace/knn/Debug/_sds/.llvm/calcDistancesHW.cfrewrite  -o /home/harris/workspace/knn/Debug/_sds/swstubs/calcDist.cpp  /home/harris/workspace/knn/Debug/_sds/swstubs/unix_calcDist.cpp  --  -c  -I/home/harris/workspace/knn/src -I/home/harris/workspace/knn/src -Wall -O0 -g -fmessage-length=0 -MMD -MP -D __SDSCC__  -target arm-linux-gnueabihf -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -O0 -g -w    -I /opt/Xilinx/SDx/2016.4/aarch32-linux/include  -I /opt/Xilinx/SDx/2016.4/Vivado_HLS/include   -I/opt/Xilinx/SDx/2016.4/SDK/gnu/aarch32/lin/gcc-arm-linux-gnueabi/arm-linux-gnueabihf/include/c++/5.2.1 -I/opt/Xilinx/SDx/2016.4/SDK/gnu/aarch32/lin/gcc-arm-linux-gnueabi/arm-linux-gnueabihf/include/c++/5.2.1/arm-linux-gnueabihf -I/opt/Xilinx/SDx/2016.4/SDK/gnu/aarch32/lin/gcc-arm-linux-gnueabi/arm-linux-gnueabihf/include/c++/5.2.1/backward -I/opt/Xilinx/SDx/2016.4/SDK/gnu/aarch32/lin/gcc-arm-linux-gnueabi/lib/gcc/arm-linux-gnueabihf/5.2.1/include -I/opt/Xilinx/SDx/2016.4/SDK/gnu/aarch32/lin/gcc-arm-linux-gnueabi/lib/gcc/arm-linux-gnueabihf/5.2.1/include-fixed -I/opt/Xilinx/SDx/2016.4/SDK/gnu/aarch32/lin/gcc-arm-linux-gnueabi/arm-linux-gnueabihf/include -I/opt/Xilinx/SDx/2016.4/SDK/gnu/aarch32/lin/gcc-arm-linux-gnueabi/arm-linux-gnueabihf/libc/usr/include
+cd /home/harris/workspace/knn/Debug
+cd /home/harris/workspace/knn/Debug/_sds/swstubs
+# INFO: [SDSoC 0-0] Compile hardware access API functions
+arm-linux-gnueabihf-gcc       -I /opt/Xilinx/SDx/2016.4/aarch32-linux/include  -I /opt/Xilinx/SDx/2016.4/Vivado_HLS/include -c  /home/harris/workspace/knn/Debug/_sds/swstubs/portinfo.c
+arm-linux-gnueabihf-g++      -I /opt/Xilinx/SDx/2016.4/aarch32-linux/include  -I /opt/Xilinx/SDx/2016.4/Vivado_HLS/include -c  /home/harris/workspace/knn/Debug/_sds/swstubs/cf_stub.c
+arm-linux-gnueabihf-ar crs /home/harris/workspace/knn/Debug/_sds/swstubs/libxlnk_stub.a /home/harris/workspace/knn/Debug/_sds/swstubs/portinfo.o /home/harris/workspace/knn/Debug/_sds/swstubs/cf_stub.o
+cd /home/harris/workspace/knn/Debug/_sds/swstubs
+# INFO: [SDSoC 0-0] Compile accelerator stub functions
+arm-linux-gnueabihf-g++ -c calcDist.cpp -I/home/harris/workspace/knn/src -I/home/harris/workspace/knn/src -Wall -O0 -g -fmessage-length=0 -MMD -MP -D __SDSCC__      -I /opt/Xilinx/SDx/2016.4/aarch32-linux/include  -I /opt/Xilinx/SDx/2016.4/Vivado_HLS/include -o calcDist.o
+cd /home/harris/workspace/knn/Debug
+cd /home/harris/workspace/knn/Debug/_sds/swstubs
+arm-linux-gnueabihf-ar crs /home/harris/workspace/knn/Debug/_sds/swstubs/libknn.a /home/harris/workspace/knn/Debug/_sds/swstubs/portinfo.o /home/harris/workspace/knn/Debug/_sds/swstubs/cf_stub.o /home/harris/workspace/knn/Debug/_sds/swstubs/calcDist.o
+cd /home/harris/workspace/knn/Debug
+# INFO: [SDSoC 0-0] Link application ELF file
+arm-linux-gnueabihf-g++    /home/harris/workspace/knn/Debug/_sds/swstubs/calcDist.o /home/harris/workspace/knn/Debug/_sds/swstubs/main.o     -L /opt/Xilinx/SDx/2016.4/aarch32-linux/lib -L/home/harris/workspace/knn/Debug/_sds/swstubs -Wl,--start-group  -Wl,--end-group -Wl,--start-group    -lpthread -lsds_lib -lxlnk_stub  -Wl,--end-group -o /home/harris/workspace/knn/Debug/_sds/swstubs/knn.elf
+arm-linux-gnueabihf-objcopy -R .xdinfo -R .xddata -R .xdasm -R .xdfcnmap -R .xdhlscore -R .xdif -R .xdparams -R .xdcore -R .xdsdata -R .xdpp /home/harris/workspace/knn/Debug/_sds/swstubs/knn.elf
+cd /home/harris/workspace/knn/Debug
+# INFO: [SDSoC 0-0] Enable generation of hardware programming files
+# INFO: [SDSoC 0-0] Enable generation of boot files
+# INFO: [SDSoC 0-0] Calling system_linker for partition 0
+system_linker -cf-input /home/harris/workspace/knn/Debug/_sds/.llvm/apsys_0.xml -cf-output-dir _sds/p0 -ip-db /home/harris/workspace/knn/Debug/_sds/.cdb/xd_ip_db.xml -ip-repo /home/harris/workspace/knn/Debug/_sds/iprepo/repo -sds-pf /opt/Xilinx/SDx/2016.4/platforms/zybo:linux  -sds-sys-config linux -sds-proc a9_0 -bitstream -bit-name knn.elf.bit -boot-files   -target-os linux -mdev-no-swgen -mdev-no-xsd -sdsoc -sd-output-dir _sds/p0/sd_card -bit-binary -elf /home/harris/workspace/knn/Debug/_sds/swstubs/knn.elf
+# All user specified timing constraints are met.
+# sds++ completed at Thu Nov 27 01:36:51 EET 2025

@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2016.4_sdx (64-bit)
+# SW Build 1806307 on Thu Mar  9 15:24:27 MST 2017
+# IP Build 1759159 on Thu Jan 26 07:31:30 MST 2017
+# Start of session at: Thu Nov 27 01:34:58 2025
+# Process ID: 33203
+# Current directory: /home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/impl_1
+# Command line: vivado -log zybo_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source zybo_wrapper.tcl -notrace
+# Log file: /home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/impl_1/zybo_wrapper.vdi
+# Journal file: /home/harris/workspace/knn/Debug/_sds/p0/ipi/zybo.runs/impl_1/vivado.jou
+#-----------------------------------------------------------
+source zybo_wrapper.tcl -notrace
